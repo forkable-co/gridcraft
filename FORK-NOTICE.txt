@@ -1,0 +1,13 @@
+forkable-co/gridcraft
+=====================
+
+This repository is a fork of storytold/gridcraft
+(https://github.com/storytold/gridcraft), maintained by forkable-co for use as a
+pinned dependency of grid0 (https://github.com/forkable-co/grid0).
+
+It may contain modifications relative to the forked point; see the git history for
+the changes. The upstream work is licensed under MIT OR Apache-2.0 (see LICENSE-MIT
+and LICENSE-APACHE), which continue to apply. This notice records that the sources
+may be modified, satisfying the "state changes" requirement of Apache-2.0 §4(b).
+
+Original copyright: the ArtCraft Team and the GridCraft contributors.
