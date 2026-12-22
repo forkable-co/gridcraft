@@ -3268,6 +3268,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "gridcraft-icon-art"
+version = "0.20.0"
+
+[[package]]
 name = "gridcraft-math"
 version = "0.20.0"
 dependencies = [
