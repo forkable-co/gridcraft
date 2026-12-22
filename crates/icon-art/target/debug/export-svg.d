@@ -1,1 +1,0 @@
-/home/alex/projects/gridcraft-fork/crates/icon-art/target/debug/export-svg: /home/alex/projects/gridcraft-fork/crates/icon-art/src/bin/export-svg.rs /home/alex/projects/gridcraft-fork/crates/icon-art/src/lib.rs
