@@ -1,6 +1,10 @@
 *~
 plan/
 /target
+# Member crates build into the workspace root target/; never commit a crate's own
+# build output or a stray per-crate lockfile (the root Cargo.lock owns the graph).
+crates/*/target/
+crates/icon-art/Cargo.lock
 /dist
 /corpus
 /log

@@ -1,0 +1,11 @@
+[package]
+name = "gridcraft-icon-art"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+description = "GridCraft's icon artwork, drawn on a 16×16 grid over a Canvas trait (egui-free)."
+
+[lints]
+workspace = true
